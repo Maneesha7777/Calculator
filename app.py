@@ -5,7 +5,7 @@ st.title("Calculator Application")
 number1=st.number_input("Insert a Number",placeholder="Enter your first number")
 number2=st.number_input("Insert a Number",placeholder="Enter your second number")
 
-operation=st.selectbox("Select the operation",("Addition","Subtraction"))
+operation=st.selectbox("Select the operation",("Addition","Subtraction","Multiplication","Division"))
 
 ret=st.button("Calculate")
 
@@ -14,5 +14,9 @@ if ret:
         st.write(number1+number2)
     elif operation=="Subtraction":
         st.write(number1-number2)
+    elif operation=="Multiplication":
+            st.write(number1*number2)
+    elif operation=="Division":
+            st.write(number1/number2)
     
         
